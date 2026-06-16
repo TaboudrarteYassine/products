@@ -1,0 +1,234 @@
+/* ==========================================================================
+   Product Management System – Custom Styles
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Layout & Sidebar
+   -------------------------------------------------------------------------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+    transition: all 0.3s;
+}
+
+.sidebar .nav-link {
+    border-radius: 8px;
+    margin-bottom: 2px;
+    transition: all 0.2s;
+}
+
+.sidebar .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar .nav-link.active {
+    background-color: #3b82f6;
+    color: #fff !important;
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.4);
+}
+
+/* --------------------------------------------------------------------------
+   Page Content
+   -------------------------------------------------------------------------- */
+#page-content-wrapper {
+    min-height: 100vh;
+}
+
+/* --------------------------------------------------------------------------
+   Cards & Stats
+   -------------------------------------------------------------------------- */
+.stat-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-radius: 14px;
+    border-left: 5px solid #3b82f6;
+    overflow: hidden;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12) !important;
+}
+
+.stat-card .stat-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #64748b;
+}
+
+.stat-card .stat-value {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.2;
+}
+
+.stat-card .stat-icon {
+    width: 54px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+/* Card accent colors */
+.stat-card.accent-primary { border-left-color: #3b82f6; }
+.stat-card.accent-success { border-left-color: #22c55e; }
+.stat-card.accent-warning { border-left-color: #f59e0b; }
+.stat-card.accent-info    { border-left-color: #06b6d4; }
+.stat-card.accent-secondary { border-left-color: #64748b; }
+.stat-card.accent-danger    { border-left-color: #ef4444; }
+
+/* Card body adjustments */
+.stat-card .card-body {
+    padding: 1.25rem 1.5rem;
+}
+
+/* Chart cards */
+.chart-card {
+    border-radius: 14px;
+    border: none;
+}
+
+.chart-card .card-header {
+    border-bottom: 1px solid #eef2f6;
+    padding: 1rem 1.5rem;
+}
+
+.chart-card .card-header h5 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.chart-card .card-body {
+    padding: 1.25rem 1.5rem;
+}
+
+/* Dashboard section titles */
+.dashboard-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.dashboard-title i {
+    color: #3b82f6;
+}
+
+/* --------------------------------------------------------------------------
+   Tables
+   -------------------------------------------------------------------------- */
+.table > :not(caption) > * > * {
+    padding: 12px 16px;
+    vertical-align: middle;
+}
+
+.table thead th {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #64748b;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+/* --------------------------------------------------------------------------
+   Forms
+   -------------------------------------------------------------------------- */
+.form-control:focus,
+.form-select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.15);
+}
+
+/* --------------------------------------------------------------------------
+   Buttons
+   -------------------------------------------------------------------------- */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn-lg {
+    border-radius: 10px;
+}
+
+.btn-group-sm > .btn {
+    border-radius: 6px;
+}
+
+.btn-primary {
+    background-color: #3b82f6;
+    border-color: #3b82f6;
+}
+
+.btn-primary:hover {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+/* --------------------------------------------------------------------------
+   Pagination
+   -------------------------------------------------------------------------- */
+.pagination .page-link {
+    border-radius: 8px;
+    margin: 0 2px;
+    color: #1e293b;
+    border: none;
+    padding: 8px 14px;
+    font-weight: 500;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #3b82f6;
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.4);
+}
+
+.pagination .page-item.disabled .page-link {
+    color: #94a3b8;
+}
+
+/* --------------------------------------------------------------------------
+   Alerts
+   -------------------------------------------------------------------------- */
+.alert {
+    border: none;
+    border-radius: 10px;
+}
+
+/* --------------------------------------------------------------------------
+   Modal
+   -------------------------------------------------------------------------- */
+.modal-content {
+    border-radius: 16px;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Sidebar
+   -------------------------------------------------------------------------- */
+@media (max-width: 767.98px) {
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        position: relative;
+    }
+
+    #wrapper {
+        flex-direction: column;
+    }
+}
